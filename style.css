@@ -1,0 +1,45 @@
+.product-card {
+    width: 250px;
+    padding: 20px;
+    background: hsla(211, 96%, 62%, 1);
+
+background: linear-gradient(90deg, hsla(211, 96%, 62%, 1) 0%, hsla(295, 94%, 76%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(211, 96%, 62%, 1) 0%, hsla(295, 94%, 76%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(211, 96%, 62%, 1) 0%, hsla(295, 94%, 76%, 1) 100%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#439CFB", endColorstr="#F187FB", GradientType=1 );
+    margin: auto;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;   
+    transition: 0.5s;   
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.product-card:hover {
+    transform: rotate(2deg);
+}
+.product-card img {
+    width: 100%;
+    color: #4a4646;
+    transition: 0.5s;
+}
+.product-card:hover img {
+    transform: scale(1.1); 
+}
+.btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #ff4d4d;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transform: translateY(100px);
+    transition: 0.5s;
+}
+.product-card:hover .btn {
+    transform: translateY(0);
+}
